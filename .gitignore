@@ -53,3 +53,11 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Ignore all files
+*
+
+# Except source files, build scripts and configuration files
+!*.* 
+
+.vscode/
